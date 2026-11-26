@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f8ff" />
+    <meta name="description" content="電子名片示範：用一個網頁介紹自己，並在 LINE 分享。" />
+    <title>電子名片示範</title>
+    <style>
+      :root { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", sans-serif; color: #1d2c4a; background: #f6f8ff; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+      main { width: min(100%, 440px); background: #fff; border: 1px solid #e2e8f6; border-radius: 28px; padding: 34px 28px; box-shadow: 0 22px 60px #30487a16; }
+      .avatar { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 22px; background: #d9e6ff; color: #274c9a; font-size: 27px; font-weight: 800; letter-spacing: .03em; }
+      .eyebrow { margin: 26px 0 6px; color: #536eaa; font-size: 14px; font-weight: 700; letter-spacing: .08em; }
+      h1 { font-size: clamp(28px, 8vw, 36px); line-height: 1.15; margin: 0; }
+      .role { color: #49618c; margin: 12px 0 0; font-weight: 600; }
+      .intro { line-height: 1.75; margin: 20px 0 28px; color: #43516b; }
+      .links { display: grid; gap: 10px; }
+      a { color: inherit; text-decoration: none; }
+      .button { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 18px; border: 1px solid #cbd7f2; border-radius: 14px; font-weight: 700; transition: transform .15s, background .15s; }
+      .button:hover { transform: translateY(-2px); background: #f2f6ff; }
+      .button:focus-visible { outline: 3px solid #5984e8; outline-offset: 3px; }
+      .primary { background: #2858bb; border-color: #2858bb; color: white; }
+      .primary:hover { background: #1c459b; }
+      .note { border-top: 1px solid #edf0f7; padding-top: 18px; margin: 28px 0 0; color: #697792; line-height: 1.6; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="avatar" aria-hidden="true">YC</div>
+      <p class="eyebrow">DIGITAL BUSINESS CARD · DEMO</p>
+      <h1>朱怡潔 <span lang="en">Yi-Chieh Chu</span></h1>
+      <p class="role">UI/UX × Frontend Developer</p>
+      <p class="intro">你好！這是一張電子名片示範。點下方按鈕，就能前往作品集或用 Email 聯絡我。</p>
+      <nav class="links" aria-label="聯絡與作品連結">
+        <!-- 上線前，把下方的範例網址和 Email 換成自己的資料。 -->
+        <a class="button primary" href="https://github.com/" target="_blank" rel="noopener noreferrer">查看作品集（示範）</a>
+        <a class="button" href="mailto:hello@example.com">寄 Email（示範）</a>
+      </nav>
+      <p class="note">這是示範頁，連結和信箱都還不是本人資料。取得自己的 LINE 加好友連結後，也能在這裡加一個「加我的 LINE」按鈕。</p>
+    </main>
+  </body>
+</html>
